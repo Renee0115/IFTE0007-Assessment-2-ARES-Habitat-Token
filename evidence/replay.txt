@@ -1,0 +1,25 @@
+IssueApproved 0xdb05f2a75ab2bf40872936fc462760372ae3510a84e4007a8be4e92aa31b629f
+Issued 0xa8b908879aac8cb70466b8e554a26a1a1e008b8f89bfe038db6570f5b57945b2
+PASS: receipt reconciliation, offline replay, recipient, spent ID, target, method, amount, report, chain and stale evidence checks.
+IssueApproved 12436965 0xe2b83518b97208be2078ae6b446d8235b5f097dc13a5dd0b172ed6ddaa0c9598
+Issued 12436984 0xa40d9c4549c43dd6806d2b3276bb1e7698dfad6fd412a5f21b57b88365bc0307
+[ 83, 393, 400, 7, 30625, false ]
+[ 93, 403, 410, 7, 30615, true ]
+control 10 REVIEW_REQUIRED []
+ineligible 10 REJECT [ 'recipient' ]
+used ID 10 REJECT [ 'id' ]
+above local mandate 101 REJECT [ 'amount' ]
+above backing 30616 REJECT [ 'amount', 'headroom' ]
+wrong report 10 REJECT [ 'report' ]
+wrong target 10 REJECT [ 'contract' ]
+wrong function 10 REJECT [ 'method' ]
+wrong network 10 REJECT [ 'network' ]
+0xbdc60a 2026-12-29T13:59:12.000Z 30615 410 403000000000000000000 [ '0x0000000000000000000000000000000000000000', '0', '0', 'false' ] [ '0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1', '10', '1', 'true' ] synthetic [ 'report' ]
+[
+  '0x',
+  'execution reverted: Ineligible recipient',
+  'execution reverted: Invalid or reused ID',
+  '0x',
+  'execution reverted: Capacity exceeded or zero',
+  'execution reverted: Check evidence'
+]

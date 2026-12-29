@@ -1,0 +1,40 @@
+0.8.39+commit.ce47f2c8.Emscripten.clang
+solc 0.8.39 | OpenZeppelin 5.0.2 | Paris | optimizer 200 | creation bytes 7385
+LOCAL ONLY | chain 31337 | contract 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Local deployment tx 0x7ce0fca7deb67e89a12506b7764230d39dd8e304fcfbaa31a259758f8738a7e0
+1 PASS initial supply = 0
+2 PASS old evidence rejected: Stale report
+3 PASS above physical cap rejected: Above annual cap
+4 PASS missing approval rejected: Missing or spent approval
+5 PASS issuer approving own action rejected: Reviewer only
+6 PASS ineligible destination rejected: Ineligible recipient
+7 PASS overissue rejected: Capacity exceeded or zero
+8 PASS wrong issuer rejected: Issuer only
+Local issue tx 0xe6c66a69e9091c85d67ae4d5b2f5859664e9a4825cb36f35ecd210264dd84c61
+9 PASS C receives 100 AHT = 100000000000000000000
+10 PASS repeated execution rejected: Missing or spent approval
+11 PASS repeated request rejected: Invalid or reused ID
+12 PASS transfer outside register rejected: Ineligible recipient
+13 PASS holder count among C to G = 5
+Local booking tx 0xa854b34edeeb3508f79316b28c2f5eae399e1e20660fe8459dabdfdef7a9e686
+14 PASS C balance after booking = 53000000000000000000
+15 PASS day 10 occupancy = 1
+16 PASS day 16 occupancy = 1
+17 PASS day 17 occupancy = 0
+18 PASS supply after redemption = 93000000000000000000
+19 PASS redemption does not reopen capacity = 30925
+20 PASS insufficient balance rejected: ERC20InsufficientBalance
+21 PASS out of range stay rejected: Outside service year
+22 PASS daily limit reached = 85
+23 PASS 86th room on same day rejected: Day full
+24 PASS partially full stay rejected: Day full
+25 PASS no partial reservation = 0
+26 PASS no charge on rejection = 10000000000000000000
+27 PASS approval past report validity rejected: Check evidence
+28 PASS reduced ceiling halts issuance = 0
+29 PASS superseded report rejected: Check evidence
+30 PASS operations hold rejected: Operations on hold
+31 PASS day already started rejected: Day already started
+32 PASS unused days reduce mintable supply = 30755
+33 PASS expired series rejected: Series expired
+All 33 checks passed. Simulated roles only. Rejections use eth_call, not mined transactions.

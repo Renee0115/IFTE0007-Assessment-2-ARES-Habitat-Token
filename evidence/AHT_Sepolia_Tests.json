@@ -1,0 +1,186 @@
+{
+  "network": "Sepolia",
+  "chainId": 11155111,
+  "block": 12432338,
+  "blockHash": "0xafcb36f36c3c1cfccb7808788a7cf4d8142c2c8d6ab35b747fbc3a04b3c221d6",
+  "utc": "2026-12-28T21:12:36.000Z",
+  "method": "Read-only eth_call simulations against a fixed block via ethereum-sepolia-rpc.publicnode.com. No signed transactions or state changes.",
+  "tests": [
+    {
+      "test": "Approval 1 exists and spent=true",
+      "request": {
+        "id": 0,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0x46a1a0950000000000000000000000000000000000000000000000000000000000000001"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 0,
+        "result": "0x00000000000000000000000055fbbf12ded29d03a4b9de19da0c0f86d99aafa1000000000000000000000000000000000000000000000000000000000000006400000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001"
+      }
+    },
+    {
+      "test": "Issuer repeats issue(1)",
+      "request": {
+        "id": 1,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0xfaf647040168a098237559ca2675bdf4ff10baa4",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0xcc872b660000000000000000000000000000000000000000000000000000000000000001"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "error": {
+          "code": 3,
+          "message": "execution reverted: Missing or spent approval",
+          "data": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000194d697373696e67206f72207370656e7420617070726f76616c00000000000000"
+        }
+      }
+    },
+    {
+      "test": "Removed recipient eligibility=false",
+      "request": {
+        "id": 2,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0x0713b139000000000000000000000000a25c3de703f001e18f584d43ab7a7da92548e235"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "test": "Transfer 1 AHT to removed recipient",
+      "request": {
+        "id": 3,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0xa9059cbb000000000000000000000000a25c3de703f001e18f584d43ab7a7da92548e2350000000000000000000000000000000000000000000000000de0b6b3a7640000"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "error": {
+          "code": 3,
+          "message": "execution reverted: Ineligible recipient",
+          "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000014496e656c696769626c6520726563697069656e74000000000000000000000000"
+        }
+      }
+    },
+    {
+      "test": "Control transfer 1 AHT to holder 2",
+      "request": {
+        "id": 4,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0xa9059cbb000000000000000000000000c1b1d4dd6166b07928c4f4191b513e09a724154a0000000000000000000000000000000000000000000000000de0b6b3a7640000"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000001"
+      }
+    },
+    {
+      "test": "Supply 393 AHT (18 decimals)",
+      "request": {
+        "id": 5,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0x18160ddd"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "result": "0x0000000000000000000000000000000000000000000000154df879cbf8840000"
+      }
+    },
+    {
+      "test": "Issued 400",
+      "request": {
+        "id": 6,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0x5f1ff549"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000190"
+      }
+    },
+    {
+      "test": "Redeemed 7",
+      "request": {
+        "id": 7,
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+            "to": "0xfa8df26e3d515a9170f6602648b70db1751f1d1b",
+            "data": "0xe231bff0"
+          },
+          "0xbdb3d2"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 7,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000007"
+      }
+    }
+  ]
+}
