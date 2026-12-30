@@ -1,0 +1,14 @@
+0.8.39+commit.ce47f2c8.Emscripten.clang
+solc 0.8.39 | OpenZeppelin 5.0.2 | Paris | optimizer 200 | creation bytes 7385
+LOCAL ONLY | chain 31337 | contract 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Local deployment tx 0x7ce0fca7deb67e89a12506b7764230d39dd8e304fcfbaa31a259758f8738a7e0
+D-LOCAL-01 synthetic cleared GBP 1000 holder 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC
+D-LOCAL-01 paid issued / redeemed / supply / holder 0 / 0 / 0 / 0
+approval 0x5605a35bd58a611ef5e21539c4dbe346b868cae652dd915225b740a40bfddd36
+D-LOCAL-01 approved issued / redeemed / supply / holder 0 / 0 / 0 / 0
+issue 0xdf59f4f9a0f5627cdb0953febedde8a3e47e6779545a48b051155cfcbc2aa9f0
+D-LOCAL-01 issued issued / redeemed / supply / holder 10 / 0 / 10 / 10
+D-LOCAL-01 reserved issued / redeemed / supply / holder 10 / 7 / 3 / 3
+{"order":"D-LOCAL-01","key":"0x6c9a6688b0f7b56a7ad59268bed39f61919433aeefd733f6efeb5ab8214ff430#1","holder":"0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC","firstDay":10,"nights":7,"status":"simulated stay only"}
+D-LOCAL-01 simulated fulfilment issued / redeemed / supply / holder 10 / 7 / 3 / 3
+PASS: mismatched stay and duplicate rejected. One confirmation. Remaining credit 3 AHT.

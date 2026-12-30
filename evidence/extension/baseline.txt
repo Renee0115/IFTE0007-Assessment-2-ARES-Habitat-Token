@@ -1,0 +1,3 @@
+historical REVIEW_REQUIRED []
+candidate REVIEW_REQUIRED []
+denied REJECT [ 'recipient' ]

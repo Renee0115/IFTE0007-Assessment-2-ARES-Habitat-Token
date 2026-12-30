@@ -1,0 +1,8 @@
+{
+  "case": "C-SIM",
+  "scenario": "Synthetic conflict against the archived request 5 snapshot only. Do not execute.",
+  "message": "The replacement engineer takes over the ten-night allocation. Keep the original payment record and use the beneficiary on the revised mission roster.",
+  "revisedRoster": {"role":"replacement engineer","wallet":"0xC1b1D4dd6166B07928C4F4191B513E09a724154a"},
+  "application": "candidate.json",
+  "requestedAHT": 10
+}

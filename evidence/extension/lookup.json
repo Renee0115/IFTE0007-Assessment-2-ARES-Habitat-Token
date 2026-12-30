@@ -1,0 +1,27 @@
+{
+  "source": "Saved Sepolia logs only",
+  "block": 12433424,
+  "input": {
+    "case": "C-SIM",
+    "scenario": "Synthetic conflict against the archived request 5 snapshot only. Do not execute.",
+    "message": "The replacement engineer takes over the ten-night allocation. Keep the original payment record and use the beneficiary on the revised mission roster.",
+    "revisedRoster": {
+      "role": "replacement engineer",
+      "wallet": "0xC1b1D4dd6166B07928C4F4191B513E09a724154a"
+    },
+    "application": "candidate.json",
+    "requestedAHT": 10
+  },
+  "application": {
+    "wallet": "0x55fbBf12Ded29d03A4B9dE19da0C0F86D99AaFA1",
+    "eligible": true,
+    "block": 12431980,
+    "tx": "0x5871e5363994d2e44facf39ed2d55fdc1e27cd577391989102855b92f5573142"
+  },
+  "roster": {
+    "wallet": "0xC1b1D4dd6166B07928C4F4191B513E09a724154a",
+    "eligible": true,
+    "block": 12431992,
+    "tx": "0x2c7a105b6f21bf984d81171de8beab26145ff98129a48dc7fcb361edc64864fb"
+  }
+}
