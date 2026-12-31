@@ -1,0 +1,110 @@
+1
+00:00:00,000 --> 00:00:11,000
+What happens if two perfectly eligible wallets turn up on the
+same application? Which one should receive the tokens?
+
+2
+00:00:11,000 --> 00:00:22,000
+That question came up when I tested ARES Habitat Token, a
+prototype for research teams sharing accommodation on Mars.
+
+3
+00:00:22,000 --> 00:00:32,250
+One AHT buys one night in a pressurised room, subject to
+availability. The settlement and payments are simulated.
+
+4
+00:00:32,250 --> 00:00:43,000
+Of a hundred cabins, ten are set aside for maintenance and five
+for emergencies. That leaves eighty-five available each day.
+
+5
+00:00:43,000 --> 00:00:53,500
+Over three hundred and sixty-five days, that's thirty-one
+thousand and twenty-five room nights. A busy date can still sell
+out.
+
+6
+00:00:53,500 --> 00:01:03,500
+Here's the contract on Sepolia. Etherscan matched the source
+code. It can't verify how many rooms are actually usable.
+
+7
+00:01:03,500 --> 00:01:14,250
+Let's follow request five. The issuer had published a capacity
+report, and the recipient already held eighty-three tokens.
+
+8
+00:01:14,250 --> 00:01:25,250
+Codex used a saved block to compare two applications under the
+same conditions. The script checked eligibility, capacity and
+report age.
+
+9
+00:01:25,250 --> 00:01:36,000
+The first request was for ten tokens. It passed those checks and
+went to a human reviewer as an unsigned proposal.
+
+10
+00:01:36,000 --> 00:01:46,500
+When I substituted a wallet that had been removed from the
+register, the check failed. No transaction data was produced.
+
+11
+00:01:46,500 --> 00:01:57,000
+For the valid request, the reviewer approved the exact details.
+Approval alone didn't change the supply. The issuer then
+executed request five.
+
+12
+00:01:57,000 --> 00:02:07,500
+Look at the same wallet before and after. Eighty-three became
+ninety-three. I controlled both signing accounts, so independent
+oversight remains untested.
+
+13
+00:02:07,500 --> 00:02:18,250
+Now, back to those two wallets. In a separate simulation, a
+replacement engineer took over, but the payment reference stayed
+the same.
+
+14
+00:02:18,250 --> 00:02:29,000
+The roster and application named different wallets. A simple
+rule can spot that difference. Both addresses passed the
+eligibility check.
+
+15
+00:02:29,000 --> 00:02:39,500
+Codex looked up the records and flagged the missing
+authorisation. It held the request for the registrar. No new
+proposal was issued.
+
+16
+00:02:39,500 --> 00:02:50,250
+To test fulfilment, I used a separate local order. A simulated
+thousand-pound payment covered ten tokens. Booking seven nights
+left three.
+
+17
+00:02:50,250 --> 00:03:00,750
+Here's the distinction. Burning seven tokens still left seven
+nights to deliver. Only the matching simulated stay cleared that
+obligation.
+
+18
+00:03:00,750 --> 00:03:11,500
+The register rejected a six-night record and a duplicate. But it
+loses its memory on restart, and it can't prove anyone stayed.
+
+19
+00:03:11,500 --> 00:03:22,500
+Back on Sepolia, four hundred and ten tokens were issued. Seven
+were burned. The four holder balances add up to four hundred and
+three.
+
+20
+00:03:22,500 --> 00:03:33,500
+So the ledger balances. Before a real pilot, I'd still need
+independent inventory checks, persistent booking records and a
+funded refund process.
